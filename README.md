@@ -2,6 +2,8 @@
 
 WordPress developer from Croatia. I build plugins, contribute to Learn WordPress, and use AI agents to make the repetitive parts of my work faster, always with a human reviewing the result.
 
+[LinkedIn](https://www.linkedin.com/in/melita-poropat/)
+
 ## WordPress
 
 - [Swim Club Manager](https://wordpress.org/plugins/swim-club-manager/): a plugin for swim clubs to manage members, groups, fees, attendance and competitions by season, published on WordPress.org ([source](https://github.com/melbos/swim-club-manager))
