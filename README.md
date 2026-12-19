@@ -1,0 +1,13 @@
+# Hi, I'm Melita 👋
+
+WordPress developer from Croatia. I build plugins, contribute to Learn WordPress, and use AI agents to make the repetitive parts of my work faster, always with a human reviewing the result.
+
+## WordPress
+
+- [Swim Club Manager](https://wordpress.org/plugins/swim-club-manager/): a plugin for swim clubs to manage members, groups, fees, attendance and competitions by season, published on WordPress.org ([source](https://github.com/melbos/swim-club-manager))
+- [Intermediate Plugin Developer lessons](https://github.com/melbos/intermediate-plugin-developer-lessons): lesson drafts for the Learn WordPress pathway ([WordPress/Learn#2044](https://github.com/WordPress/Learn/issues/2044))
+
+## AI projects
+
+- [Lesson video agent](https://github.com/melbos/lesson-video-agent): turns a lesson script into a draft lesson video with slides, highlighted code, captions and local AI narration (Kokoro), then checks its own output by transcribing the audio back to text
+- [AI job-hunt agents](https://github.com/melbos/ai-job-hunt-agents): Claude Code subagents and a portable skill that find WordPress jobs, verify each at its source and draft applications, without ever sending anything
