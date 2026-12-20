@@ -1,12 +1,13 @@
 # Hi, I'm Melita 👋
 
-WordPress developer from Croatia. I build plugins, contribute to Learn WordPress, and use AI agents to make the repetitive parts of my work faster, always with a human reviewing the result.
+WordPress plugin and theme developer from Croatia. I build plugins and block themes, contribute to Learn WordPress, and use AI agents to make the repetitive parts of my work faster, always with a human reviewing the result.
 
 [LinkedIn](https://www.linkedin.com/in/melita-poropat/)
 
 ## WordPress
 
 - [Swim Club Manager](https://wordpress.org/plugins/swim-club-manager/): a plugin for swim clubs to manage members, groups, fees, attendance and competitions by season, published on WordPress.org ([source](https://github.com/melbos/swim-club-manager))
+- [Athletics Club](https://github.com/melbos/athletics-club): a block theme for recreational running and athletics clubs, with four designs, sections built on core blocks and translation-ready patterns ([try it in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/melbos/athletics-club/main/blueprint.json))
 - [Intermediate Plugin Developer lessons](https://github.com/melbos/intermediate-plugin-developer-lessons): lesson drafts for the Learn WordPress pathway ([WordPress/Learn#2044](https://github.com/WordPress/Learn/issues/2044))
 
 ## AI projects
