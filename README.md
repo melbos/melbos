@@ -7,7 +7,7 @@ WordPress plugin and theme developer from Croatia. I build plugins and block the
 ## WordPress community
 
 - Mentor in the [WordPress Credits](https://wordpress.org/education/credits/) contribution program
-- [WordPress Campus Connect](https://wordpress.org/education/campus-connect/) organizer at Juraj Dobrila University of Pula (UNIPU)
+- [WordPress Campus Connect](https://wordpress.org/education/campus-connect/) organizer at [Juraj Dobrila University of Pula (UNIPU)](https://events.wordpress.org/campusconnect/2026/unipu/)
 
 ## WordPress
 
