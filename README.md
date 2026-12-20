@@ -4,6 +4,11 @@ WordPress plugin and theme developer from Croatia. I build plugins and block the
 
 [LinkedIn](https://www.linkedin.com/in/melita-poropat/)
 
+## WordPress community
+
+- Mentor in the [WordPress Credits](https://wordpress.org/education/credits/) contribution program
+- [WordPress Campus Connect](https://wordpress.org/education/campus-connect/) organizer at Juraj Dobrila University of Pula (UNIPU)
+
 ## WordPress
 
 - [Swim Club Manager](https://wordpress.org/plugins/swim-club-manager/): a plugin for swim clubs to manage members, groups, fees, attendance and competitions by season, published on WordPress.org ([source](https://github.com/melbos/swim-club-manager))
