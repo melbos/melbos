@@ -1,6 +1,6 @@
 # Hi, I'm Melita 👋
 
-WordPress plugin and theme developer from Croatia. I build plugins and block themes, contribute to Learn WordPress, and use AI agents to make the repetitive parts of my work faster, always with a human reviewing the result.
+WordPress developer from Croatia. I contribute to WordPress, and use AI agents to make the repetitive parts of my work more efficient, always with a human reviewing the result.
 
 [WordPress.org profile](https://profiles.wordpress.org/mebo/) · [LinkedIn](https://www.linkedin.com/in/melita-poropat/)
 
