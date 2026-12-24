@@ -1,6 +1,6 @@
 # Hi, I'm Melita 👋
 
-WordPress developer from Croatia. I contribute to WordPress, and use AI agents to make the repetitive parts of my work more efficient, always with a human reviewing the result.
+Engineer. Educator. wp_takumi();
 
 [WordPress.org profile](https://profiles.wordpress.org/mebo/) · [LinkedIn](https://www.linkedin.com/in/melita-poropat/)
 
@@ -9,11 +9,6 @@ WordPress developer from Croatia. I contribute to WordPress, and use AI agents t
 - Mentor in the [WordPress Credits](https://wordpress.org/education/credits/) contribution program
 - [WordPress Campus Connect](https://wordpress.org/education/campus-connect/) organizer at [Juraj Dobrila University of Pula (UNIPU)](https://events.wordpress.org/campusconnect/2026/unipu/)
 
-## WordPress
-
-- [Swim Club Manager](https://wordpress.org/plugins/swim-club-manager/): a plugin for swim clubs to manage members, groups, fees, attendance and competitions by season, published on WordPress.org ([source](https://github.com/melbos/swim-club-manager))
-- [Athletics Club](https://github.com/melbos/athletics-club): a block theme for recreational running and athletics clubs, with four designs, sections built on core blocks and translation-ready patterns ([try it in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/melbos/athletics-club/main/blueprint.json))
-- [Intermediate Plugin Developer lessons](https://github.com/melbos/intermediate-plugin-developer-lessons): lesson drafts for the Learn WordPress pathway ([WordPress/Learn#2044](https://github.com/WordPress/Learn/issues/2044))
 
 ## AI projects
 
